@@ -36,7 +36,7 @@ Two jobs: introduce Kaisa, and send visitors to **Cal.com** (`cal.com`, username
 /assets/css/style.css
 /assets/js/main.js        mobile nav only
 /assets/fonts/            woff2 + OFL licences
-/assets/img/              favicon.svg, og-image.png (1200×630), photos as webp with width/height
+/assets/img/              favicon.svg, og-image-et-v2.jpg + og-image-en-v2.jpg (1200×630 share images, <300 KB; bump the version in the file name when they change), photos as webp with width/height
 /robots.txt, /sitemap.xml
 ```
 Internal page links are **relative** to the page's folder (e.g. `en/`, `../`, `privaatsus/`, `../#asukohad`), never root-absolute (`/en/`) and never `index.html`, so the site works under a subpath (GitHub Pages: sanderilves.github.io/kaisa-rahu-site/), locally and on the final domain. Canonical/hreflang/og URLs stay absolute.
